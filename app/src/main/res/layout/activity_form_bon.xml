@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="#FFFFFF">
+
+        <!-- Logo Bon -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/logo_bon"
+            android:layout_marginBottom="16dp"
+            android:contentDescription="Logo Bon"
+            android:scaleType="centerInside" />
+
+        <!-- Judul Halaman -->
+        <TextView
+            android:id="@+id/txtJudulBon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Silakan Pilih Jenis Bon"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Tombol Form: Bon Permintaan -->
+        <Button
+            android:id="@+id/btnBonPermintaan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➕ Bon Permintaan Material"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#1565C0"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:paddingVertical="14dp"
+            android:elevation="4dp" />
+
+        <!-- Tombol Form: Bon Pengembalian -->
+        <Button
+            android:id="@+id/btnBonPengembalian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♻️ Bon Pengembalian Material"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:paddingVertical="14dp"
+            android:elevation="4dp" />
+
+        <!-- Tombol Ambil Data -->
+        <Button
+            android:id="@+id/btnAmbilDataAPI"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔄 Ambil Data"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#388E3C"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:paddingVertical="14dp"
+            android:elevation="4dp" />
+
+        <!-- Tombol Info Barang -->
+        <Button
+            android:id="@+id/btnInfoBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📌 Info Barang: Nama - Jumlah"
+            android:layout_marginBottom="24dp"
+            android:backgroundTint="#0288D1"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:paddingVertical="14dp"
+            android:elevation="4dp" />
+
+        <!-- Judul Daftar Barang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📦 Daftar Barang"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0D47A1"
+            android:layout_marginBottom="12dp" />
+
+        <!-- RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerBarang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</ScrollView>
